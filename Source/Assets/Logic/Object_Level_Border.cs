@@ -1,7 +1,7 @@
 ﻿using UnityEngine;
 using System.Collections;
 
-public class Level_Border_Script : MonoBehaviour {
+public class Object_Level_Border : MonoBehaviour {
 
 	public Transform Player_Transform;
 	public Rigidbody Player_RigidBody;
@@ -9,8 +9,8 @@ public class Level_Border_Script : MonoBehaviour {
 	bool Player_Rigidbody_Kinematic_Mode_In_Enter_Moment;
 
 	public static bool Level_Border_Touched = false;
-	private bool Local_Level_Border_Touched = false;
-	private bool Local_Level_Border_Access = true;
+//	private bool Local_Level_Border_Touched = false;
+//	private bool Local_Level_Border_Access = true;
 
 
 
@@ -32,7 +32,7 @@ public class Level_Border_Script : MonoBehaviour {
 	void OnTriggerEnter (Collider Trigger)
 	{
 
-		 Transform Player_Buffer;
+//		 Transform Player_Buffer;
 	
 	
 

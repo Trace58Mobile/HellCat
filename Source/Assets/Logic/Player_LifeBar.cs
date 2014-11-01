@@ -1,7 +1,7 @@
 ﻿using UnityEngine;
 using System.Collections;
 
-public class HellCat_LifeBar_Script : MonoBehaviour {
+public class Player_LifeBar : MonoBehaviour {
 
 	public GUITexture HellCat_LifeBar_GUITexture;
 	public Texture HellCat_3_Lifes_texture ;
